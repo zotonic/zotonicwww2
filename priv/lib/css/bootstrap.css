@@ -955,7 +955,7 @@ input.form-control:focus {
   display: none;
   padding: 0;
   margin: 0;
-  font-weight: bold;
+  font-weight: 400;
   font-size: 1rem;
   color: #777777;
 }
@@ -6610,7 +6610,7 @@ body.search-overlay-open #header-wrapper {
   margin: 0;
   color: var(--site-muted);
   font-size: 0.78rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -6677,7 +6677,7 @@ body.search-overlay-open #header-wrapper {
   color: var(--site-accent);
   font-family: var(--site-ui-font);
   font-size: 0.78rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.09em;
   text-transform: uppercase;
 }
@@ -6755,6 +6755,22 @@ body.search-overlay-open #header-wrapper {
   text-align: right;
 }
 
+.search-filters {
+  margin-bottom: 1rem;
+}
+.search-filters > summary {
+  display: list-item;
+  padding: 0.65rem 0;
+  color: var(--site-accent);
+  font-size: 0.9rem;
+  font-weight: 400;
+  list-style: disclosure-closed inside;
+  cursor: pointer;
+}
+.search-filters[open] > summary {
+  list-style-type: disclosure-open;
+}
+
 .search-facets {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -6769,7 +6785,7 @@ body.search-overlay-open #header-wrapper {
   margin: 0 0 0.6rem;
   color: var(--site-muted);
   font-size: 0.76rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.07em;
   text-transform: uppercase;
 }
@@ -6855,10 +6871,10 @@ body.search-overlay-open #header-wrapper {
 }
 .search-result-card h3 {
   margin: 0.3rem 0 0.55rem;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.1rem;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.3;
 }
 
@@ -6866,7 +6882,7 @@ body.search-overlay-open #header-wrapper {
   margin: 0;
   color: var(--site-muted);
   font-size: 0.72rem;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -6937,7 +6953,7 @@ body.search-overlay-open #header-wrapper {
 }
 .page-meta a {
   color: var(--site-accent);
-  font-weight: 600;
+  font-weight: 400;
   text-decoration-line: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
@@ -6948,7 +6964,7 @@ body.search-overlay-open #header-wrapper {
 }
 
 .page-meta__type {
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.035em;
   text-transform: uppercase;
 }
@@ -7049,16 +7065,16 @@ h2 + .subject-label-list {
 }
 .media-metadata__header h2 {
   order: -1;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: clamp(1.25rem, 2vw, 1.55rem);
-  font-style: normal;
-  font-weight: 700;
+  font-style: italic;
+  font-weight: 400;
   line-height: 1.2;
 }
 .media-metadata__header p {
   color: var(--site-accent);
   font-size: 0.72rem;
-  font-weight: 750;
+  font-weight: 400;
   letter-spacing: 0.07em;
   text-transform: uppercase;
 }
@@ -7080,7 +7096,7 @@ h2 + .subject-label-list {
   margin: 0 0 0.25rem;
   color: var(--site-muted);
   font-size: 0.68rem;
-  font-weight: 750;
+  font-weight: 400;
   letter-spacing: 0.055em;
   line-height: 1.25;
   text-transform: uppercase;
@@ -7102,7 +7118,7 @@ h2 + .subject-label-list {
   font-family: var(--site-ui-font);
   font-size: 0.78rem;
   font-style: normal;
-  font-weight: 750;
+  font-weight: 400;
   letter-spacing: 0.055em;
   text-transform: uppercase;
 }
@@ -7125,13 +7141,13 @@ h2 + .subject-label-list {
   color: var(--site-accent);
   cursor: pointer;
   font-size: 0.86rem;
-  font-weight: 700;
+  font-weight: 400;
   list-style-position: inside;
 }
 .media-metadata__exif summary small {
   color: var(--site-muted);
   font-size: 0.72rem;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: 0.03em;
 }
 .media-metadata__exif summary:hover, .media-metadata__exif summary:focus-visible {
@@ -7159,7 +7175,7 @@ h2 + .subject-label-list {
 }
 .media-metadata__exif-list dt {
   color: var(--site-muted);
-  font-weight: 650;
+  font-weight: 400;
 }
 .media-metadata__exif-list dd {
   color: var(--site-ink);
@@ -7202,7 +7218,7 @@ h2 + .subject-label-list {
   color: var(--site-muted);
   font-family: var(--site-ui-font);
   font-size: 0.78rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -7231,7 +7247,7 @@ h2 + .subject-label-list {
   border-radius: 0.4rem;
   font-family: var(--site-ui-font);
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.3;
   cursor: pointer;
 }
@@ -7395,7 +7411,7 @@ h2 + .subject-label-list {
   color: var(--subject-label-color);
   font-family: var(--site-ui-font);
   font-size: 0.82rem;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.15;
   text-decoration: none;
 }
@@ -7468,7 +7484,7 @@ h2 + .subject-label-list {
   margin: 0 0 0.75rem;
   color: var(--site-ink);
   font-size: 0.82rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.055em;
   line-height: 1.3;
   text-transform: uppercase;
@@ -7523,10 +7539,10 @@ h2 + .subject-label-list {
 .related-content > h2 {
   width: 100%;
   margin-bottom: 1.5rem;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.35rem;
-  font-style: normal;
-  font-weight: 700;
+  font-style: italic;
+  font-weight: 400;
 }
 
 .related-content__grid {
@@ -7557,7 +7573,7 @@ h2 + .subject-label-list {
 }
 .related-content__grid article h3 {
   margin: 0.3rem 0 0.75rem;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.15rem;
   font-style: normal;
   line-height: 1.3;
@@ -7586,7 +7602,7 @@ h2 + .subject-label-list {
   color: var(--site-muted);
   font-family: var(--site-ui-font);
   font-size: 0.75rem !important;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -7637,7 +7653,7 @@ h2 + .subject-label-list {
   font-family: var(--site-ui-font);
   font-size: 0.82rem;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.06em;
   line-height: 1.4;
   text-transform: uppercase;
@@ -7696,7 +7712,7 @@ h2 + .subject-label-list {
 }
 .content-list__meta span {
   color: var(--site-accent);
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.055em;
   text-transform: uppercase;
 }
@@ -7713,10 +7729,10 @@ h2 + .subject-label-list {
 }
 
 .content-list__title {
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.15rem;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.3;
 }
 .content-list__title a {
@@ -7781,7 +7797,7 @@ h2 + .subject-label-list {
   color: var(--site-accent);
   font-family: var(--site-ui-font);
   font-size: 0.76rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -7871,7 +7887,7 @@ h2 + .subject-label-list {
   margin-bottom: 0.45rem;
   color: var(--site-muted);
   font-size: 0.78rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.055em;
   text-transform: uppercase;
 }
@@ -7912,7 +7928,7 @@ h2 + .subject-label-list {
   padding: 0.55rem 0;
   cursor: pointer;
   font-size: 0.84rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.035em;
 }
 .reference-facet-group summary span:last-child {
@@ -8017,10 +8033,10 @@ h2 + .subject-label-list {
 }
 .reference-result h3 {
   margin: 0.3rem 0 0.5rem;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.15rem;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.3;
 }
 .reference-result h3 .reference-result__link {
@@ -8047,7 +8063,7 @@ h2 + .subject-label-list {
   color: var(--site-muted);
   font-family: var(--site-ui-font);
   font-size: 0.72rem;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -8073,7 +8089,7 @@ h2 + .subject-label-list {
 }
 .reference-explorer__empty h3 {
   margin-top: 0;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-style: normal;
 }
 
@@ -8136,7 +8152,7 @@ h2 + .subject-label-list {
   color: var(--site-accent) !important;
   font-family: var(--site-ui-font);
   font-size: 0.76rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -8184,10 +8200,10 @@ h2 + .subject-label-list {
   width: auto;
   min-width: 0;
   margin: 0;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.15rem;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.3;
 }
 .category-cluster-card > header > span {
@@ -8332,10 +8348,10 @@ h2 + .subject-label-list {
 }
 .category-index__card h3 {
   margin: 0 0 0.45rem;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.05rem;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
 }
 .category-index__card p {
   margin: 0 0 0.75rem;
@@ -8408,7 +8424,7 @@ h2 + .subject-label-list {
   font-family: var(--site-ui-font);
   font-size: 0.7rem;
   font-style: normal;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -8723,10 +8739,10 @@ h2 + .subject-label-list {
 }
 .home-release-list__item h3 {
   margin: 0.35rem 0 0.65rem;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: clamp(1.35rem, 2.2vw, 1.85rem);
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.2;
 }
 .home-release-list__item h3 a {
@@ -8752,13 +8768,13 @@ h2 + .subject-label-list {
 }
 .home-entry__type span {
   color: var(--site-accent);
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.075em;
   text-transform: uppercase;
 }
 .home-entry__type time {
   color: var(--site-muted);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: 0.025em;
 }
 
@@ -8811,7 +8827,7 @@ h2 + .subject-label-list {
 }
 .home-reading-list__meta span {
   color: var(--site-accent);
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.055em;
   text-transform: uppercase;
 }
@@ -8825,10 +8841,10 @@ h2 + .subject-label-list {
 }
 .home-reading-list__copy h3 {
   margin: 0 0 0.5rem;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.2rem;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.3;
 }
 .home-reading-list__copy h3 a {
@@ -8900,10 +8916,10 @@ h2 + .subject-label-list {
   margin: 0;
 }
 .home-media-shelf__header h3 {
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.2rem;
   font-style: normal;
-  font-weight: 750;
+  font-weight: 400;
   line-height: 1.2;
 }
 .home-media-shelf__header p {
@@ -8996,7 +9012,7 @@ h2 + .subject-label-list {
   color: rgb(28, 165, 222);
   font-family: var(--site-ui-font);
   font-size: 0.65rem;
-  font-weight: 800;
+  font-weight: 400;
   letter-spacing: 0.06em;
   line-height: 1;
   background: rgba(255, 255, 255, 0.94);
@@ -9018,10 +9034,10 @@ h2 + .subject-label-list {
 .home-media-card__copy h4 {
   margin: 0.25rem 0 0.35rem;
   overflow-wrap: anywhere;
-  font-family: var(--site-ui-font);
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1rem;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.3;
 }
 .home-media-card__copy h4 a {
@@ -9036,7 +9052,7 @@ h2 + .subject-label-list {
   color: var(--site-accent);
   font-family: var(--site-ui-font);
   font-size: 0.7rem;
-  font-weight: 750;
+  font-weight: 400;
   letter-spacing: 0.055em;
   line-height: 1.2;
   text-transform: uppercase;
@@ -9204,6 +9220,9 @@ input:focus-visible {
   }
   .search-feedback--overlay {
     padding: 1rem;
+  }
+  .search-feedback--overlay .search-summary {
+    display: none;
   }
   .search-summary {
     display: block;
@@ -9406,7 +9425,7 @@ input:focus-visible {
 .guide-navigation .guide-outline summary {
   cursor: pointer;
   color: #266c91;
-  font-weight: 600;
+  font-weight: 400;
 }
 .guide-navigation .guide-outline ol {
   width: auto;
@@ -9555,7 +9574,7 @@ main article .body ul > li {
 }
 .guide-extra summary {
   cursor: pointer;
-  font-weight: 600;
+  font-weight: 400;
   font-size: 1rem;
 }
 .guide-extra summary::after {
@@ -9576,10 +9595,10 @@ main .related-pages {
 }
 main .related-pages h2 {
   margin: 0 0 1rem;
-  font-family: inherit;
+  font-family: Athelas, Constantia, Georgia, serif;
   font-size: 1.25rem;
-  font-style: normal;
-  font-weight: 700;
+  font-style: italic;
+  font-weight: 400;
 }
 main .related-pages .related-pages__grid {
   display: grid;

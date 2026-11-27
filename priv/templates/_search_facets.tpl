@@ -2,6 +2,12 @@
 {% with search.facets.subject.counts|slice:[8] as subjects %}
 {% with search.facets.module.counts|slice:[8] as modules %}
     {% if categories or subjects or modules or search.category or search.subject or search.module %}
+        {% if is_overlay %}
+            <details class="search-filters">
+                <summary>
+                    {_ Filters _}{% if search.category or search.subject or search.module %} — {_ Active _}{% endif %}
+                </summary>
+        {% endif %}
         <div class="search-facets" aria-label="{_ Filter search results _}">
             {% if categories %}
                 <div class="search-facet-group">
@@ -50,6 +56,9 @@
                    data-search-clear data-search-form="{{ search_form_id }}">{_ Clear filters _}</a>
             {% endif %}
         </div>
+        {% if is_overlay %}
+            </details>
+        {% endif %}
     {% endif %}
 {% endwith %}
 {% endwith %}
