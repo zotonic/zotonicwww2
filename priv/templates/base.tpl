@@ -45,8 +45,10 @@
     -->
     {% lib
           "css/bootstrap.css"
+          "css/z.modal.css"
           "css/logon.css"
           "css/survey.css"
+          "css/z.image-placeholder.css"
           minify
     %}
 
