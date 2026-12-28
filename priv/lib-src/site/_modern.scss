@@ -3588,11 +3588,32 @@ main .related-pages {
 @media screen and (min-width: 1000px) {
     .sidebar-layout {
         display: grid;
-        grid-template-columns: minmax(14rem, 22%) minmax(0, 1fr);
-        gap: clamp(2rem, 4vw, 4rem);
+        grid-template-columns: $content-width $sidebar-width;
+        justify-content: space-between;
+    }
+
+    // The grid already reserves the right margin for navigation.
+    .sidebar-layout__page {
+        grid-area: 1 / 1;
+
+        :where(p, footer, h3, h4, h5, .page-meta, .page-subjects, .subject-label-list--meta, .article-toc) {
+            width: 100%;
+        }
+
+        .body :is(ol, ul) { width: auto; }
+        figure, figure img.maincolumn { max-width: 100%; }
+
+        article :is(aside, .edit-github, .sidenote, .marginnote, figcaption) {
+            float: none;
+            display: block;
+            width: auto;
+            max-width: 100%;
+            margin-inline: 0;
+        }
     }
 
     .sidebar-menus {
+        grid-area: 1 / 2;
         position: sticky;
         top: 6rem;
         align-self: start;

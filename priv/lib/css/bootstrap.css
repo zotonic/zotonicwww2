@@ -9727,10 +9727,30 @@ main .related-pages .related-pages__arrow {
 @media screen and (min-width: 1000px) {
   .sidebar-layout {
     display: grid;
-    grid-template-columns: minmax(14rem, 22%) minmax(0, 1fr);
-    gap: clamp(2rem, 4vw, 4rem);
+    grid-template-columns: 70% 25%;
+    justify-content: space-between;
+  }
+  .sidebar-layout__page {
+    grid-area: 1/1;
+  }
+  .sidebar-layout__page :where(p, footer, h3, h4, h5, .page-meta, .page-subjects, .subject-label-list--meta, .article-toc) {
+    width: 100%;
+  }
+  .sidebar-layout__page .body :is(ol, ul) {
+    width: auto;
+  }
+  .sidebar-layout__page figure, .sidebar-layout__page figure img.maincolumn {
+    max-width: 100%;
+  }
+  .sidebar-layout__page article :is(aside, .edit-github, .sidenote, .marginnote, figcaption) {
+    float: none;
+    display: block;
+    width: auto;
+    max-width: 100%;
+    margin-inline: 0;
   }
   .sidebar-menus {
+    grid-area: 1/2;
     position: sticky;
     top: 6rem;
     align-self: start;
