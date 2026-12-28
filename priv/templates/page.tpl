@@ -1,7 +1,33 @@
 {% extends "base.tpl" %}
 
+{% block content_area %}
+    {% with m.zotonicwww2_sidebar.navigation[id] as navigation %}
+        {% if navigation.menus %}
+            <div class="sidebar-layout">
+                <div class="sidebar-menus">
+                    {% for sidebar in navigation.menus %}
+                        {% include "_sidebar_menu.tpl" sidebar=sidebar id=id %}
+                    {% endfor %}
+                </div>
+                <div class="sidebar-layout__page">
+        {% endif %}
+        {% inherit %}
+        {% if navigation.menus %}
+                </div>
+            </div>
+        {% endif %}
+    {% endwith %}
+{% endblock %}
+
+{% block below_body %}
+    {% inherit %}
+    {% if navigation.menus %}
+        {% include "_sidebar_menu_children.tpl" sidebars=navigation.menus id=id %}
+    {% endif %}
+{% endblock %}
+
 {% block content_before %}
-    {% include "_guide_navigation.tpl" id=id %}
+    {% include "_guide_navigation.tpl" id=id sidebar_pages=navigation.pages %}
 {% endblock %}
 
 {% block content %}

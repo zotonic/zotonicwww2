@@ -7,7 +7,7 @@
             <li>{% if part == id %}<span aria-current="page">{{ part.title }}</span>{% else %}<a href="{{ part.page_url }}?guide={{ guide.root }}">{{ part.title }}</a>{% endif %}</li>
         {% endfor %}
     </ol>
-    {% if guide.parent %}
+    {% if guide.parent and (not sidebar_pages or (guide.siblings -- sidebar_pages)) %}
         <details class="guide-outline">
             <summary>{_ In this section _}: {{ guide.parent.title }}</summary>
             <ol>{% for item in guide.siblings %}

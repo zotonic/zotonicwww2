@@ -9,6 +9,14 @@
     }
 
     function initNavigation() {
+        const wide = window.matchMedia("(min-width: 1000px)");
+        document.querySelectorAll(".sidebar-menu").forEach(function (menu) {
+            menu.open = wide.matches;
+            wide.addEventListener("change", function (event) {
+                menu.open = event.matches;
+            });
+        });
+
         const header = document.getElementById("header-wrapper");
 
         if (!header) {

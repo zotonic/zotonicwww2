@@ -36,7 +36,7 @@ and search observers for the Zotonic website.
 
 % The datamodel version, as used by the z_module_manager to call
 % the manage_schema function.
--mod_schema(27).
+-mod_schema(28).
 
 % Modules that should be started before this module
 % In this case 'acl' as an edge to 'acl_user_group_managers' is
@@ -113,6 +113,10 @@ manage_schema(_Version, Context) ->
         % to be inserted.
         % Visually indented so that the hierarchy is clear.
         categories = [
+            {sidebar_menu, menu, [
+                {title, <<"Sidebar menu">>},
+                {summary, <<"Show this menu alongside the pages it contains.">>}
+            ]},
             {documentation, text, [
                 {title, <<"Documentation">>}
             ]},

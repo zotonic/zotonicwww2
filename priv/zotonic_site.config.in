@@ -61,6 +61,7 @@
         mod_editor_tinymce,
 
         mod_admin,
+        mod_admin_frontend,
         mod_admin_category,
         mod_admin_config,
         mod_admin_identity,

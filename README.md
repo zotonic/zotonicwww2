@@ -2,6 +2,18 @@
 
 The second incarnation of the Zotonic web site - also used as an example site.
 
+## Sidebar menus
+
+In Admin, create and publish a **Sidebar menu** under **Menu**. Its title
+labels the navigation. Add existing pages and drag them into reading order.
+Use a real overview page for each parent. Its direct children appear as
+links with summaries below the article.
+
+Saving the menu updates all member pages through `hasmenupart`. A page can
+belong to several sidebar menus. Visitors only see accessible menus and
+branches. Keep guide reading order in `haspart` and use sidebar menus to
+group pages across guides, cookbooks and reference documentation.
+
 ## Documentation import
 
 The site maintains a disposable checkout of `zotonic/zotonic` below the
